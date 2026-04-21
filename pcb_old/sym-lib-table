@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Keyboard40-rescue")(type "KiCad")(uri "${KIPRJMOD}/Keyboard40-rescue.kicad_sym")(options "")(descr ""))
+)
